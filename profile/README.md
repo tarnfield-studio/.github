@@ -1,6 +1,6 @@
 # Tarnfield
 
-Websites, web apps and AI automation for small businesses in South Africa and the UK.
+Websites and web apps for small businesses in South Africa and the UK.
 
 - Website: https://tarnfieldstudio.com
 - Start a project: https://tarnfieldstudio.com/start
